@@ -1,6 +1,6 @@
-# Kişisel Alan
+# Naber?
 
-Burası benim kişisel depo alanım, kendi cihazlarım için kullanıyorum. Seni ilgilendiren bir şey yok, uzatmadan çıkabilirsin.
+uzatmadan çıkabilirsin.
 
 ```json
 {
